@@ -5,7 +5,7 @@
 ## Day 1 — 2026-12-15
 **Hours worked:** 4
 **Shipped today:** Set up the Next.js + TypeScript project with ESLint, Vitest and a GitHub Actions CI workflow. Defined the typed domain model (workload lines, models, levers, reports). Built the model price table for six providers (OpenAI, Anthropic, Google, Mistral, DeepSeek, Llama on Groq) with a source link per model, and wrote the tier method in MODEL_TIERS.md. Checked prices against the official pages and recorded the dates in PRICING_SOURCES.md.
-**Learned:**how prompt caching is priced differently by provider: Anthropic has a cache-write fee, OpenAI and Google only a discounted read price
+**Learned:** how prompt caching is priced differently by provider: Anthropic has a cache-write fee, OpenAI and Google only a discounted read price
 **Stuck on:** a pricing page that didn't list cache prices clearly
 **Tomorrow:** Build the deterministic cost engine (downgrade, routing, caching, batch, committed) and write the tests, including one proving levers aren't double-counted. Message people for the customer conversations.
 
