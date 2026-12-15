@@ -1,6 +1,5 @@
 # PRICING_SOURCES.md
 
-> **Before submitting:** open each URL, confirm every number, update `lib/pricing.ts` if anything changed (and swap in each provider's *current* flagship/mid/small models for submission week), then replace `____` with the date you checked. Prices are USD per 1M tokens, standard tier, short context.
 
 
 ## OpenAI
@@ -72,7 +71,4 @@
   - Prompt caching: not modelled (no caching price published/used) — checked ____
   - Batch discount: 50% — https://groq.com/pricing — checked ____
 
-## Notes
-- DeepSeek publishes only two API models, so there is no separate "smallest" entry; if that has changed, add one.
-- Meterline committed-capacity discount: flat 20% of list price, as specified in the brief (not a provider price).
-- Caching/batch stack assumption: discounts multiply (batch applied to cost left after caching). This is conservative; confirm per provider.
+
