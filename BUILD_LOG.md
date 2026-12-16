@@ -10,11 +10,16 @@
 **Tomorrow:** Build the deterministic cost engine (downgrade, routing, caching, batch, committed) and write the tests, including one proving levers aren't double-counted. Message people for the customer conversations.       
 
 ## Day 2 — 2026-12-16
-**Hours worked:** TODO
-**Shipped today:** TODO
-**Learned:** TODO
-**Stuck on:** TODO
-**Tomorrow:** TODO
+
+**Hours worked:** 5
+
+**Shipped today:** Built the deterministic cost engine in lib/engine.ts. It applies five levers in a fixed order (cheaper model, routing, prompt caching, batch pricing, committed capacity), each working on the cost the previous lever left, so savings are never double-counted. Added 9 engine tests in tests/engine.test.ts, including one proving the lever savings sum exactly to current minus optimised cost, and one checking caching is priced on the recommended model rather than the replaced one.   
+
+**Learned:** Discounts interact. If I recommend replacing a model, the caching saving has to use the new model's cache price.    
+
+**Stuck on:** Deciding how to handle a user already on the cheapest model.    
+
+**Tomorrow:** Build the workload form with saved state, the results page with the lever chart, and report storage. Hold or schedule my first customer conversation.
 
 ## Day 3 — 2026-12-17
 **Hours worked:** TODO
