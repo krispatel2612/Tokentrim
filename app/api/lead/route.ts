@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { clientIp, rateLimit } from "@/lib/ratelimit";
 import { getReport, saveLead } from "@/lib/store";
+import { siteUrl } from "@/lib/siteurl";
 
 const body = z.object({
   email: z.string().email().max(200),
@@ -27,7 +28,7 @@ export async function POST(req: Request) {
 
   let emailed = false;
   if (process.env.RESEND_API_KEY && process.env.EMAIL_FROM) {
-    const url = `${process.env.NEXT_PUBLIC_SITE_URL ?? ""}/r/${d.reportId}`;
+    const url = `${siteUrl(req)}/r/${d.reportId}`;
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
